@@ -1,0 +1,1 @@
+Download the PlantVillage dataset from the link in the main README. Extract it so each class is a folder under `data/plantvillage/`. Dataset files are intentionally not included in this repository because of size and licensing/source terms. Do not commit the dataset unless its license explicitly permits redistribution.
